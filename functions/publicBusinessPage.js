@@ -254,7 +254,7 @@ exports.publicSitemap = functions.https.onRequest(async (req, res) => {
       "https://stallwale.in/products/digital-store-automation.html": "2026-11-05",
       "https://stallwale.in/ai-discovery.html": "2026-11-17",
       "https://stallwale.in/guides.html": "2026-10-09",
-      "https://stallwale.in/about.html": "2026-11-17",
+      "https://stallwale.in/about.html": "2026-12-01",
       "https://stallwale.in/success-stories.html": "2026-11-16",
       "https://stallwale.in/contact.html": "2026-10-08",
       "https://stallwale.in/community.html": "2026-11-17",
